@@ -1,0 +1,61 @@
+---
+title: "Usage"
+description: "Syntax, options, and research modes for /last30days."
+---
+
+## Basic syntax
+
+```bash
+/last30days [topic]
+/last30days [topic] for [tool]
+```
+
+The first form researches a general topic. The second tailors the output to a specific tool (e.g., ChatGPT, Midjourney, Claude).
+
+## Query types
+
+The skill automatically classifies your query into one of four types:
+
+| Type | Description | Example |
+|------|-------------|---------|
+| **Prompting** | Prompt engineering for a specific tool | `/last30days portrait prompts for midjourney` |
+| **Recommendations** | Product or tool recommendations | `/last30days best AI coding assistants` |
+| **News** | Recent developments and announcements | `/last30days openai announcements` |
+| **General** | Broad topic research | `/last30days AI workflow automation` |
+
+## Options
+
+| Flag | Description |
+|------|-------------|
+| `--quick` | Faster research — 8-12 sources per platform |
+| `--deep` | Comprehensive analysis — 50-70 Reddit posts, 40-60 X posts |
+| `--sources=reddit` | Research Reddit only |
+| `--sources=x` | Research X only |
+| `--debug` | Enable verbose logging |
+
+### Examples with options
+
+```bash
+/last30days react server components --deep
+/last30days trending AI tools --sources=reddit --quick
+```
+
+## Research modes
+
+The skill automatically selects a research mode based on available API keys:
+
+- **Full mode** — Reddit + X + WebSearch (both API keys configured)
+- **Partial mode** — One platform + WebSearch (one API key configured)
+- **Web-only mode** — WebSearch only (no social API keys)
+
+## Follow-up queries
+
+After the initial research, you can ask follow-up questions using the same research context. The skill maintains expert status on the topic without running new searches unless you ask about a different topic.
+
+## Output format
+
+Results include:
+- Specific recommendations and patterns discovered
+- Engagement metrics showing community validation
+- Research statistics (sources scanned, platforms used)
+- A tailored, copy-paste-ready prompt matching the format the research recommends

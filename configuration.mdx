@@ -1,0 +1,35 @@
+---
+title: "Configuration"
+description: "API keys, caching, and integration options."
+---
+
+## API keys
+
+API keys are loaded from `~/.config/last30days/.env`.
+
+| Key | Required | Purpose |
+|-----|----------|---------|
+| `OPENAI_API_KEY` | Yes | Powers Reddit research via web search |
+| `XAI_API_KEY` | No | Enables X/Twitter research |
+
+Without `XAI_API_KEY`, the skill operates in partial mode using Reddit and web search only.
+
+## Caching
+
+The skill implements a 24-hour TTL cache for repeated queries. Cached results are stored locally and reused automatically when you research the same topic within 24 hours.
+
+## Integration with other skills
+
+Other Claude Code skills can access /last30days research findings through:
+
+1. **Direct command execution** — Run `/last30days` and capture context output
+2. **File-based retrieval** — Read from the local cache directory
+3. **Dynamic path generation** — Flexible loading of cached results
+4. **JSON export** — Programmatic consumption of structured data
+
+## Technical details
+
+- The system automatically selects current model versions for API calls
+- Manual model pinning is available for consistency across sessions
+- Data processing includes enrichment, normalization, similarity-based deduplication, and popularity scoring
+- Social sources are weighted higher than web results due to engagement metrics

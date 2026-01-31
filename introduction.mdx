@@ -1,71 +1,43 @@
 ---
-title: Introduction
-description: "Welcome to the home of your new documentation"
+title: "/last30days"
+description: "A Claude Code skill that researches trending topics across Reddit and X, then synthesizes findings into copy-paste-ready prompts."
 ---
 
-<img
-  className="block dark:hidden"
-  src="/images/hero-light.png"
-  alt="Hero Light"
-/>
-<img
-  className="hidden dark:block"
-  src="/images/hero-dark.png"
-  alt="Hero Dark"
-/>
+## What is /last30days?
 
-## Setting up
+**/last30days** is a Claude Code skill that scans Reddit and X discussions from the past 30 days, identifies patterns and best practices, and generates working prompts tailored to current community consensus.
 
-The first step to world-class documentation is setting up your editing environments.
+AI guidance becomes outdated quickly. Rather than relying on months-old tutorials, /last30days finds what communities are actively upvoting and sharing *right now*.
 
-<CardGroup cols={2}>
-  <Card
-    title="Edit Your Docs"
-    icon="pen-to-square"
-    href="https://mintlify.com/docs/quickstart"
-  >
-    Get your docs set up locally for easy development
+## What it does
+
+<CardGroup cols={3}>
+  <Card title="Research" icon="magnifying-glass">
+    Scans Reddit and X for discussions from the past month on any topic you specify.
   </Card>
-  <Card
-    title="Preview Changes"
-    icon="image"
-    href="https://mintlify.com/docs/development"
-  >
-    Preview your changes before you push to make sure they're perfect
+  <Card title="Synthesize" icon="brain">
+    Identifies cross-platform patterns, best practices, and engagement-weighted insights.
+  </Card>
+  <Card title="Deliver" icon="clipboard">
+    Generates copy-paste-ready prompts or expert-level research summaries.
   </Card>
 </CardGroup>
 
-## Make it yours
+## Use cases
 
-Update your docs to your brand and add valuable content for the best user conversion.
+- **Prompt engineering** — Discover working techniques for ChatGPT, Midjourney, Claude, Figma AI, and other tools
+- **Trend discovery** — Identify viral trends, popular products, and emerging workflows
+- **Best practices** — Learn current setup guides and gotchas from developers who've solved the problems
+- **Product research** — Get community-vetted recommendations with real engagement data
 
-<CardGroup cols={2}>
-  <Card
-    title="Customize Style"
-    icon="palette"
-    href="https://mintlify.com/docs/settings/global"
-  >
-    Customize your docs to your company's colors and brands
-  </Card>
-  <Card
-    title="Reference APIs"
-    icon="code"
-    href="https://mintlify.com/docs/api-playground/openapi"
-  >
-    Automatically generate endpoints from an OpenAPI spec
-  </Card>
-  <Card
-    title="Add Components"
-    icon="screwdriver-wrench"
-    href="https://mintlify.com/docs/content/components/accordions"
-  >
-    Build interactive features and designs to guide your users
-  </Card>
-  <Card
-    title="Get Inspiration"
-    icon="stars"
-    href="https://mintlify.com/customers"
-  >
-    Check out our showcase of our favorite documentation
-  </Card>
-</CardGroup>
+## Quick example
+
+```bash
+/last30days midjourney prompts for photorealistic portraits
+```
+
+The skill researches what the community is currently recommending, then generates a ready-to-use prompt based on actual upvoted techniques — not generic advice.
+
+<Card title="Get Started" icon="rocket" href="/quickstart">
+  Install the skill and start researching in minutes.
+</Card>
